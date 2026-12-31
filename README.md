@@ -45,4 +45,4 @@ amritsar-wheat-ndvi-ndre/
 
 * Satellite-only pilot without destructive tissue-nitrogen or grain-yield calibration.
 * Resampling `20 m` `B05` pixels onto a `10 m` grid aligns arrays for band math without adding native sub-20 m detail.
-*
+
